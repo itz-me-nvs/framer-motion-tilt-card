@@ -1,15 +1,6 @@
 import { motion } from "framer-motion";
-import { useState } from "react";
 
 export default function TiltCard() {
-  const [rotation, setRotation] = useState({
-    x: 0,
-    y: 0,
-    translateX: 300,
-    scale: 1.3,
-  });
-  const [rotation2, setRotation2] = useState({ x: 10, y: -30 });
-
   return (
     <div
       style={{
